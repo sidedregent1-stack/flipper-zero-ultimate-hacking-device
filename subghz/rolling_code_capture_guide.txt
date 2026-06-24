@@ -1,0 +1,7 @@
+Rolling Code Capture and Analysis for Car Keys / Garage:
+1. Use Sub-GHz app in read mode, capture multiple button presses from target fob.
+2. Save each as separate .sub
+3. Use python/rolling_code_analyzer.py on the captures to detect sequence or predict next code.
+4. For vulnerable systems: replay valid captured code or use desync techniques.
+5. Advanced: Modify firmware source to add custom rolling code predictors or brute force modules.
+Technical note: Many cheap 433/315MHz systems use fixed or simple rolling - full replay works. Modern cars use KeeLoq or AES - requires specific attacks or side channel if possible with extended capture.

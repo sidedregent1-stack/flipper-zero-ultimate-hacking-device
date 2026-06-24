@@ -1,0 +1,9 @@
+Advanced NFC Attacks with Flipper:
+
+1. Mifare Classic Dictionary Attack: Load custom key dictionary in NFC app or firmware. Try common keys like ffffffff, a0a1a2a3a4a5, etc. for sector access.
+2. UID Cloning: Use magic cards, set UID with nfc_payload_generator.py or magic tool in app.
+3. Data Modification: Read full dump, edit blocks in hex, write back to change balance, access rights, or inject data.
+4. Emulation Bypass: Emulate card with modified data to fool readers that don't do full crypto.
+5. Amiibo/NTAG: Full read/write/emulate with key import.
+6. Combine with GPIO: Use Flipper as Proxmark companion for advanced crypto attacks on DESFire etc.
+Full key lists and block attack examples in firmware or extend with python tools.

@@ -1,0 +1,14 @@
+UART Hardware Hack Example:
+
+Wiring: Flipper GPIO TX to target RX, RX to target TX, GND shared.
+Baud rates to try: 9600, 115200, 38400
+
+In GPIO or UART app / terminal:
+- Connect and press enter for shell
+- Common commands: ls, cat /etc/shadow, id, ifconfig
+- For embedded: dump flash with dd or specific bootloader commands
+- Privilege escalation if shell obtained.
+
+Example session log in gpio/uart_session_example.log (add your own)
+
+Extend with python/gpio_hacker.py for automated scripting of common device exploits.
