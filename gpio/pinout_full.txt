@@ -1,0 +1,20 @@
+Flipper Zero GPIO Pinout for Hardware Hacking:
+
+Top row (left to right when facing header):
+1: 3.3V (power for targets)
+2: GND
+3: UART_TX (Flipper transmits to target RX)
+4: UART_RX (Flipper receives from target TX)
+5: I2C_SCL
+6: I2C_SDA
+7: SPI_SCK / MOSI options
+8: SPI_MISO
+9: 1-Wire / GPIO
+10: 5V (limited use)
+
+Wiring examples:
+- UART to router: Flipper TX -> Device RX, Flipper RX -> Device TX, GND common. Baud 115200 usually.
+- I2C scan: Use i2c app or script to find chips at 0x48 etc.
+- SPI flash dump: Connect CLK, MOSI, MISO, CS, power. Use flashrom or custom via terminal.
+
+Full bus protocols and command examples in gpio/ scripts and python/gpio_hacker.py

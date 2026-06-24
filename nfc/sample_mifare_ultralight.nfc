@@ -1,0 +1,12 @@
+Filetype: Flipper NFC device
+Version: 2
+Device type: NTAG215
+UID: 04 12 34 56 78 90 AB
+ATQA: 00 44
+SAK: 00
+Data format version: 2
+Pages total: 135
+Page 0: 04 12 34 56
+Page 1: 78 90 AB CD
+... (full dump structure - use python generator for complete custom)
+Signature: (customize with tool)

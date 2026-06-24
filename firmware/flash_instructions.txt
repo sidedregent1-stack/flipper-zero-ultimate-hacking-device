@@ -1,0 +1,10 @@
+Full flash process for RogueMaster or Unleashed as detailed in README. Use qFlipper for easiest. For source build see firmware/build_script.sh (example):
+
+#!/bin/bash
+git clone https://github.com/RogueMaster/flipperzero-firmware-wPlugins.git
+cd flipperzero-firmware-wPlugins
+./fbt
+ls dist/
+# Then flash the .dfu with qFlipper
+
+For mods: Edit applications/main/nfc/ or subghz/ to add custom protocols/exploits then rebuild.

